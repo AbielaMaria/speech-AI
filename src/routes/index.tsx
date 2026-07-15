@@ -220,7 +220,7 @@ function Home() {
               >
                 {m.role === "assistant" ? (
                   <>
-                    <div className="prose prose-sm sm:prose-base dark:prose-invert max-w-none prose-headings:mt-4 prose-headings:mb-2 prose-pre:bg-muted prose-pre:text-foreground prose-code:before:content-none prose-code:after:content-none">
+                    <div className="markdown-body">
                       <ReactMarkdown remarkPlugins={[remarkGfm]}>{m.content}</ReactMarkdown>
                     </div>
                     <div className="mt-3 flex gap-2">
