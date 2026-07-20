@@ -175,7 +175,7 @@ function Home() {
         {messages.length === 0 && (
           <section className="text-center py-10">
             <h2 className="text-3xl sm:text-4xl font-bold tracking-tight">
-              Ask any AI question — with your voice.
+              Ask a question — with your voice.
             </h2>
             <p className="mt-3 text-muted-foreground max-w-2xl mx-auto">
               A voice-first tutor for Machine Learning, Deep Learning, NLP, Computer Vision, and
